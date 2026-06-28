@@ -1,0 +1,16 @@
+{
+  "validUsername": "standard_user",
+  "validPassword": "secret_sauce",
+  "capitalUsername": "LOCKED_OUT_USER",
+  "capitalPassword": "SECRET_SAUCE",
+  "invalidUsername": "marwaahmed",
+  "invalidPassword": "ma1234",
+  "errorMsg": "Epic sadface: Username and password do not match any user in this service",
+  "emptyErrorMSg": "Epic sadface: Username and Password is required",
+  "emptyUsernameErrorMSg": "Epic sadface: Username is required",
+  "emptyPasswordErrorMSg": "Epic sadface: Password is required"
+}
+
+
+
+
